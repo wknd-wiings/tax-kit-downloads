@@ -1,4 +1,4 @@
-# Tax Kit Downloads — GitHub Pages package (READY TO PUSH, not yet pushed)
+# Tax Kit Downloads — GitHub Pages package (LIVE — pushed Nov 26, 2026)
 
 Prepared Nov 26, 2026. This folder is the complete contents of a new GitHub repo
 named **`tax-kit-downloads`** under Douglas's account **wknd-wiings**
