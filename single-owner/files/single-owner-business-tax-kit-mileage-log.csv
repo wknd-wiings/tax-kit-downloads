@@ -1,0 +1,4 @@
+Date,Trip / Client,Odometer Start,Odometer End,Business Miles,Purpose / Notes
+2026-01-06,Client: Johnson project,84210,84244,34,EXAMPLE ROW — drove to client site and back. Delete this row and start your own.
+2026-01-09,Supply run,84260,84278,18,EXAMPLE ROW — supply store and bank. Delete this row.
+2026-01-14,Delivery,84300,84357,57,EXAMPLE ROW — delivered finished work to customer. Delete this row.

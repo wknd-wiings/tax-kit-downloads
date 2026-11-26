@@ -1,0 +1,4 @@
+Date,Trip,Odometer Start,Odometer End,Business Miles,Purpose / Notes
+2026-01-06,Post office drop-off,84210,84218,8,EXAMPLE ROW — dropped off 14 orders. Delete this row and start your own.
+2026-01-10,Sourcing run — thrift stores,84231,84266,35,EXAMPLE ROW — bought stock at two stores. Delete this row.
+2026-01-17,Craft fair — booth day,84300,84342,42,EXAMPLE ROW — sold at the fair; booth fee is in the expense log. Delete this row.

@@ -1,0 +1,4 @@
+Fecha,Vehículo,Viaje / Cliente,Propósito del viaje,Odómetro inicial,Odómetro final,Millas de negocio,Peajes y estacionamiento ($)
+2026-01-06,Camioneta Ford,Casa → sitio de trabajo del cliente,Instalación en el sitio,84210,84238,28,0
+2026-01-09,Camioneta Ford,Casa → tienda de suministros → casa,Recoger materiales para un trabajo,84302,84319,17,0
+2026-01-14,Camioneta Ford,Oficina → banco → cliente,Depósito y reunión con un cliente,84455,84471,16,3.5

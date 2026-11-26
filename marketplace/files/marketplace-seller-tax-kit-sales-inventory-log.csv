@@ -1,0 +1,4 @@
+Date Sold,Platform,Item Sold,Sale Price ($),What It Cost You ($),Platform Fees ($),Shipping Buyer Paid ($),Shipping You Paid ($),Refund? (Y/N),Notes
+2026-01-05,Etsy,Hand-knit scarf — blue,38.0,11.5,3.42,4.95,5.1,N,EXAMPLE ROW — delete this row and start your own.
+2026-01-09,eBay,Vintage denim jacket,64.99,18.0,8.71,0.0,9.35,N,"EXAMPLE ROW — free shipping, so the buyer paid $0. Delete this row."
+2026-01-14,Poshmark,Leather handbag,45.0,12.0,9.0,0.0,0.0,N,EXAMPLE ROW — Poshmark keeps the fee and provides the label. Delete this row.

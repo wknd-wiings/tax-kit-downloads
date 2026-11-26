@@ -1,0 +1,4 @@
+Date,Category,Description,Amount ($),Receipt? (Y/N),Notes
+2026-01-04,Packaging & Supplies,"Poly mailers and shipping labels, 100-pack",32.4,Y,EXAMPLE ROW — delete this row and start your own.
+2026-01-11,Software & Subscriptions,"Inventory app, monthly plan",12.0,Y,EXAMPLE ROW — delete this row.
+2026-01-16,Advertising,"Promoted listings, weekly charge",9.75,Y,EXAMPLE ROW — platform fees taken from your payouts belong in the sales log. Delete this row.
